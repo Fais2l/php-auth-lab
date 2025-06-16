@@ -14,7 +14,10 @@ This project rebuild everything that i was learnt before
 │   └── logout.php       # Logout Page.
 │
 ├── /css
-│   └── style.css        # CSS files 
+│   ├── home.css        # CSS file 
+|   ├── login.css       # longin file
+|   ├── sigin.css       # sigin file
+|   ├── style.css       # main page file
 │
 └── /js
     └── script.js        #JavaScript Page if we have.
