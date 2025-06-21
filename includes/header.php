@@ -11,7 +11,7 @@
            <nav>
               <ul>
                   <li><a href="../public/index.php">Home</a></li>
-                  <li><a href="about.php">Abou Us</a></li>
+                  <li><a href="../public/about.view.php">Abou Us</a></li>
                  <li><a href="#section-one">Computer builds</a></li>
                  <li><a href="#section-two">Widnows Keys</a></li>
                  <li><a href="section-FAqs">FAQs</a></li>
@@ -20,8 +20,8 @@
         </div>
         <!--login button-->
         <div class="longin-btton">
-            <a href="login.php" class="login-button">Login</a> "fix and sure how the login button work"
+            <a href="login.php" class="login-button">Login</a> <!--Make sure you use right way to build all the buttons in the website-->
         </div>
     </header
 </body>
-</html>
+</html> 

@@ -8,6 +8,7 @@ This project rebuild everything that i was learnt before
 │
 ├── /public
 │   ├── index.php        # The main Page.
+│   ├── about.view.php   # About us section.
 │   ├── login.php        # Login Page.
 │   ├── register.php     # Registration Page.
 │   ├── profile.php      # Profile with picture and logout button.
