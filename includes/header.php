@@ -1,27 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Header</title>
+    <title>XF Store</title>
+    <link rel="stylesheet" href="../css/style.css"> // link to the CSS file for styling
 </head>
+
 <body>
-    <header>
-        <div class="header-list">
-           <nav>
-              <ul>
-                  <li><a href="../public/index.php">Home</a></li>
-                  <li><a href="../public/about.view.php">Abou Us</a></li>
-                 <li><a href="#section-one">Computer builds</a></li>
-                 <li><a href="#section-two">Widnows Keys</a></li>
-                 <li><a href="section-FAqs">FAQs</a></li>
-              </ul>
-          </nav>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.php" class="site-logo">XF Store</a>
+            <nav class="header-nav">
+                <ul class="nav-list">
+                    <li><a href="index.php">Home</a></li>
+                    <li><a href="about.view.php">About Us</a></li>
+                    <li><a href="#section-one">Computer Builds</a></li>
+                    <li><a href="#section-two">Windows Keys</a></li>
+                    <li><a href="#section-FAQs">FAQs</a></li>
+                </ul>
+            </nav>
+            <div class="login-button-wrap">
+                <a href="login.php" class="login-button">Login</a>
+            </div>
         </div>
-        <!--login button-->
-        <div class="longin-btton">
-            <a href="login.php" class="login-button">Login</a> <!--Make sure you use right way to build all the buttons in the website-->
-        </div>
-    </header
-</body>
-</html> 
+    </header>
