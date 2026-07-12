@@ -19,10 +19,17 @@ The frontend is intentionally kept simple using Bootstrap so the main focus rema
 ```text
 recap_php/
 │
-├── assets/
-│   ├── css/
-│   ├── js/
-│   └── images/
+├── public/                     # Publicly accessible pages
+│   ├── index.php               # Home page
+│   ├── about.php
+│   ├── contact.php
+│   ├── assets/
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── images/
+│   │
+│   └── uploads/
+│       └── profile_pictures/
 │
 ├── config/
 │   ├── config.php
@@ -32,8 +39,13 @@ recap_php/
 │   ├── header.php
 │   ├── footer.php
 │   ├── navbar.php
-│   ├── auth.php
 │   └── functions.php
+│
+├── middleware/
+│   ├── auth.php
+│   ├── guest.php
+│   ├── admin.php
+│   └── user.php
 │
 ├── auth/
 │   ├── login.php
@@ -42,25 +54,21 @@ recap_php/
 │   ├── forgot_password.php
 │   └── reset_password.php
 │
-├── admin/
-│   ├── dashboard.php
-│   ├── users.php
-│   ├── roles.php
-│   └── settings.php
-│
 ├── user/
 │   ├── dashboard.php
 │   ├── profile.php
 │   ├── edit_profile.php
 │   └── change_password.php
 │
-├── uploads/
-│   └── profile_pictures/
+├── admin/
+│   ├── dashboard.php
+│   ├── users.php
+│   ├── roles.php
+│   └── settings.php
 │
 ├── logs/
 │   └── activity.log
 │
-├── index.php
 ├── .gitignore
 └── README.md
 ```
