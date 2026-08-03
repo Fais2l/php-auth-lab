@@ -123,7 +123,7 @@ recap_php/
 - [ ] User Activity Logs
 
 ## 🎨 UI
-- [ ] Bootstrap 5
-- [ ] Responsive Layout
-- [ ] Reusable Header & Footer
-- [ ] Flash Messages
+- [ ] 
+- [ ]
+- [ ] 
+- [ ] 
