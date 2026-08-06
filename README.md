@@ -17,57 +17,50 @@ The frontend is intentionally kept simple using Bootstrap so the main focus rema
 # 📁 Project Structure
 
 ```text
-recap_php/
+php-auth-lab/
 │
-├── public/                     # Publicly accessible pages
-│   ├── index.php               # Home page
-│   ├── about.php
-│   ├── contact.php
-│   ├── assets/
-│   │   ├── css/
-│   │   ├── js/
-│   │   └── images/
-│   │
-│   └── uploads/
-│       └── profile_pictures/
+├── admin/
+│   ├── dashboard.php
+│   ├── roles.php
+│   ├── settings.php
+│   └── users.php
+│
+├── assets/
+│   ├── css/
+│   │   ├── login.css
+│   │   ├── signin.css
+│   │   └── style.css
+│   └── js/
+│       └── main.js
+│
+├── auth/
+│   ├── forgot_password.php
+│   ├── login.php
+│   ├── logout.php
+│   ├── register.php
+│   └── reset_password.php
 │
 ├── config/
 │   ├── config.php
 │   └── database.php
 │
 ├── includes/
-│   ├── header.php
-│   ├── footer.php
-│   ├── navbar.php
-│   └── functions.php
-│
-├── middleware/
 │   ├── auth.php
-│   ├── guest.php
-│   ├── admin.php
-│   └── user.php
+│   ├── footer.php
+│   ├── functions.php
+│   ├── header.php
+│   └── navbar.php
 │
-├── auth/
-│   ├── login.php
-│   ├── register.php
-│   ├── logout.php
-│   ├── forgot_password.php
-│   └── reset_password.php
+├── Public/
+│   ├── about.php
+│   ├── contact.php
+│   └── index.php
 │
 ├── user/
+│   ├── change_password.php
 │   ├── dashboard.php
-│   ├── profile.php
 │   ├── edit_profile.php
-│   └── change_password.php
-│
-├── admin/
-│   ├── dashboard.php
-│   ├── users.php
-│   ├── roles.php
-│   └── settings.php
-│
-├── logs/
-│   └── activity.log
+│   └── profile.php
 │
 ├── .gitignore
 └── README.md
